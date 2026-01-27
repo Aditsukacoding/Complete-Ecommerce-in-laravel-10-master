@@ -62,3 +62,25 @@
 - ✅ Visual indicators for changed/deleted products
 - ✅ Error handling for null shipping data
 - ✅ Backward compatible with existing code
+
+# Room Chat AI Links
+
+Berikut adalah dua link room chat AI yang telah digunakan dalam pengembangan proyek ini:
+
+## Link 1: Diskusi Implementasi Awal
+**URL**: `https://chat.deepseek.com/share/wl3vnjv3sa57pf23x2`
+
+**Isi Diskusi**:
+- Percakapan awal tentang implementasi fitur order product lists
+- Diskusi teknis mengenai cara menampilkan daftar produk di halaman detail pesanan
+- Eksplorasi berbagai opsi implementasi dan pertukaran ide solusi
+
+## Link 2: Diskusi Imutabilitas Order History  
+**URL**: `https://chat.deepseek.com/share/2ctq8wto65xc8p9v0n`
+
+**Isi Diskusi**:
+- Pembahasan mendalam tentang implementasi sistem snapshot untuk order history
+- Diskusi mengenai cara menjaga data order tetap tidak berubah (immutable) meskipun produk diubah
+- Implementasi kolom snapshot di database dan logika penyimpanan data saat checkout
+- Strategi untuk menampilkan indikator perubahan produk di view
+
